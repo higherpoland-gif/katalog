@@ -493,11 +493,10 @@
   let allProducts = [];
 
   window.onload = () => {
-    const webAppUrl = "https://script.google.com/macros/s/AKfycbyUeaVAhZaS5cCbtrgDCrpKvWH-ubcaaENNILoJzSBAZwDKX7RVBxDQscayVInbufsw/exec?get=data";
-
-    fetch(webAppUrl)
+    // Читаємо дані з локального файлу data.json (лежить поруч з index.html)
+    fetch('products.json')
       .then(response => {
-        if (!response.ok) throw new Error("Помилка мережі");
+        if (!response.ok) throw new Error("Не вдалося завантажити data.json");
         return response.json();
       })
       .then(data => {
@@ -518,10 +517,10 @@
         console.error("Помилка завантаження даних:", error);
         const loader = document.getElementById('loader');
         if (loader) {
-          loader.innerHTML = `<p class="text-danger text-center">⚠️ Błąd podczas wczytywania katalogu. Spróbuj odświeżyć stronę.</p>`;
+          loader.innerHTML = `<p class="text-danger text-center">⚠️ Błąd podczas wczytywania katalogu. Upewnij się, że plik <b>data.json</b> znajduje się obok index.html.</p>`;
         }
       });
-  };
+};
 
   function handleScrollShadow() {
     const el = document.getElementById('stickyFilter');
