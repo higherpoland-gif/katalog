@@ -8479,7 +8479,7 @@
       "vatDropshipping": ""
     },
     {
-      "title": "Taczka elektryczna BAUMR-AG 800E",
+      "title": "Bez nazwy",
       "code": "pług",
       "category": "Dla domu i ogrodu, Taczki ogrodowe i koleby",
       "catParts": [
@@ -8496,15 +8496,15 @@
           "url": "https://sklep.drabiny.info/taczka-elektryczna-akumulatorowa-wozidlo-350W-150kg.html"
         }
       ],
-      "price": 1354.8600000000001,
-      "vat": 1666.4778000000001,
-      "priceDrop": 1463.2488000000003,
-      "vatDrop": 1799.7960240000004,
+      "price": 0,
+      "vat": 0,
+      "priceDrop": 0,
+      "vatDrop": 0,
       "priceDropshipping": "",
       "vatDropshipping": ""
     },
     {
-      "title": "Taczka elektryczna BAUMR-AG 800E",
+      "title": "Bez nazwy",
       "code": "kosz",
       "category": "Dla domu i ogrodu, Taczki ogrodowe i koleby",
       "catParts": [
@@ -8521,10 +8521,10 @@
           "url": "https://sklep.drabiny.info/taczka-elektryczna-akumulatorowa-wozidlo-350W-150kg.html"
         }
       ],
-      "price": 1354.8600000000001,
-      "vat": 1666.4778000000001,
-      "priceDrop": 1463.2488000000003,
-      "vatDrop": 1799.7960240000004,
+      "price": 0,
+      "vat": 0,
+      "priceDrop": 0,
+      "vatDrop": 0,
       "priceDropshipping": "",
       "vatDropshipping": ""
     },
