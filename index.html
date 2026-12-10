@@ -185,6 +185,71 @@
       transform: translateY(-4px);
       box-shadow: 0 12px 28px rgba(0,0,0,0.08);
       border-color: #e2e8f0;
+      animation: card-snow-shake 0.42s ease-in-out;
+    }
+    .product-card::before,
+    .product-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      pointer-events: none;
+      z-index: 2;
+    }
+    .product-card::before {
+      height: 20px;
+      border-radius: 14px 14px 0 0;
+      background:
+        radial-gradient(ellipse 30px 11px at 10% 0%, #fff 96%, transparent 100%),
+        radial-gradient(ellipse 38px 13px at 35% 0%, #fff 96%, transparent 100%),
+        radial-gradient(ellipse 32px 10px at 64% 0%, #fff 96%, transparent 100%),
+        radial-gradient(ellipse 42px 12px at 91% 0%, #fff 96%, transparent 100%),
+        linear-gradient(rgba(255,255,255,0.8), transparent);
+      filter: drop-shadow(0 2px 2px rgba(148,163,184,0.24));
+    }
+    .product-card::after {
+      height: 48px;
+      background:
+        radial-gradient(3px 3px at 8% 28%, #fff 98%, transparent 100%),
+        radial-gradient(2px 2px at 24% 62%, #fff 98%, transparent 100%),
+        radial-gradient(3px 3px at 42% 34%, #fff 98%, transparent 100%),
+        radial-gradient(2px 2px at 59% 72%, #fff 98%, transparent 100%),
+        radial-gradient(3px 3px at 76% 32%, #fff 98%, transparent 100%),
+        radial-gradient(2px 2px at 93% 61%, #fff 98%, transparent 100%);
+      opacity: 0.9;
+    }
+    .product-card:hover::before {
+      animation: snow-cap-fall 0.65s ease-in forwards;
+    }
+    .product-card:hover::after {
+      animation: snowflakes-fall 0.72s ease-out forwards;
+    }
+    .product-card.snow-returning::before {
+      animation: snow-cap-return 0.45s ease-out 0.55s both;
+    }
+    .product-card.snow-returning::after {
+      animation: snowflakes-return 0.45s ease-out 0.55s both;
+    }
+    @keyframes card-snow-shake {
+      0%, 100% { transform: translateY(-4px) rotate(0); }
+      25% { transform: translateY(-4px) rotate(-0.7deg); }
+      50% { transform: translateY(-4px) rotate(0.7deg); }
+      75% { transform: translateY(-4px) rotate(-0.4deg); }
+    }
+    @keyframes snow-cap-fall {
+      to { opacity: 0; transform: translate(8px, 30px) rotate(7deg); }
+    }
+    @keyframes snowflakes-fall {
+      to { opacity: 0; transform: translate(10px, 48px) rotate(55deg); }
+    }
+    @keyframes snow-cap-return {
+      from { opacity: 0; transform: translate(-8px, -30px) rotate(-7deg); }
+      to { opacity: 1; transform: translate(0, 0) rotate(0); }
+    }
+    @keyframes snowflakes-return {
+      from { opacity: 0; transform: translate(-10px, -48px) rotate(-55deg); }
+      to { opacity: 0.9; transform: translate(0, 0) rotate(0); }
     }
     .product-img {
       height: 160px;
@@ -414,6 +479,15 @@
       .sticky-filter { padding: 10px 12px; }
       .catalog-grid { padding: 12px; }
       .product-img { height: 130px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .product-card:hover,
+      .product-card:hover::before,
+      .product-card:hover::after,
+      .product-card.snow-returning::before,
+      .product-card.snow-returning::after {
+        animation: none;
+      }
     }
   </style>
 </head>
@@ -654,6 +728,11 @@
         </div>
       </div>`;
     }).join('');
+
+    container.querySelectorAll('.product-card').forEach(card => {
+      card.addEventListener('mouseenter', () => card.classList.remove('snow-returning'));
+      card.addEventListener('mouseleave', () => card.classList.add('snow-returning'));
+    });
     
     // Ініціалізуємо всі dropdowns для нових карток
     document.querySelectorAll('.dropdown-toggle').forEach(el => {
