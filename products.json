@@ -12006,31 +12006,6 @@
       "vatDropshipping": ""
     },
     {
-      "title": "Zagęszczarka SCH-ZG70TK / 60 kg Loncin H200",
-      "code": "SCH-ZG70TK",
-      "category": "Sprzęt budowlany, Zagęszczarki gruntu ubijaki",
-      "catParts": [
-        "Sprzęt budowlany",
-        "Zagęszczarki gruntu ubijaki"
-      ],
-      "mainPriority": 500,
-      "subPriority": 500,
-      "vendor": "WFD",
-      "photo": "https://drive.google.com/thumbnail?sz=w600&id=1Lle-abCOgniv02zdtaB61zMuYloT-bZy",
-      "productUrls": [
-        {
-          "label": "🔗 Produkt",
-          "url": "https://sklep.drabiny.info/zageszczarka-gruntu-ubijak-schwartzmann-90kg-1800N-6-5KM.html"
-        }
-      ],
-      "price": 779.7,
-      "vat": 959.0310000000001,
-      "priceDrop": 842.0760000000001,
-      "vatDrop": 1035.75348,
-      "priceDropshipping": "",
-      "vatDropshipping": ""
-    },
-    {
       "title": "Zagęszczarka SCH-ZG90TK",
       "code": "SCH-ZG90TK",
       "category": "Sprzęt budowlany, Zagęszczarki gruntu ubijaki",
@@ -12056,7 +12031,7 @@
       "vatDropshipping": ""
     },
     {
-      "title": "Zagęszczarka SCHWARTZMANN SCH-140TK / 120 kg",
+      "title": "Zagęszczarka SCHWARTZMANN SCH-ZG140TK-NOVA / 120 kg",
       "code": "SCH-ZG140TK-NOVA",
       "category": "Sprzęt budowlany, Zagęszczarki gruntu ubijaki",
       "catParts": [
@@ -12073,10 +12048,10 @@
           "url": "https://sklep.drabiny.info/pl/p/Zageszczarka-plytowa-gruntu-SCHWARTZMANN-ubijak-ZG140TK-120-kg-32-000-N-LONCIN-6.5-KM/2104"
         }
       ],
-      "price": 1837.7,
-      "vat": 2260.371,
-      "priceDrop": 1984.7160000000001,
-      "vatDrop": 2441.20068,
+      "price": 1015.2239999999999,
+      "vat": 1248.72552,
+      "priceDrop": 1096.44192,
+      "vatDrop": 1348.6235616,
       "priceDropshipping": "",
       "vatDropshipping": ""
     },
@@ -12223,10 +12198,35 @@
           "url": "https://sklep.drabiny.info/zageszczarka-gruntu-spalinowa-ubijak-higher-120kg-hg140tk.html"
         }
       ],
-      "price": 1952.7,
-      "vat": 2401.821,
-      "priceDrop": 1972.7,
-      "vatDrop": 2426.421,
+      "price": 1917.6,
+      "vat": 2358.6479999999997,
+      "priceDrop": 1937.6,
+      "vatDrop": 2383.248,
+      "priceDropshipping": "",
+      "vatDropshipping": ""
+    },
+    {
+      "title": "Zagęszczarka SCH-ZG70TK / 60 kg Loncin H200",
+      "code": "SCH-ZG70TK",
+      "category": "Sprzęt budowlany, Zagęszczarki gruntu ubijaki",
+      "catParts": [
+        "Sprzęt budowlany",
+        "Zagęszczarki gruntu ubijaki"
+      ],
+      "mainPriority": 500,
+      "subPriority": 500,
+      "vendor": "WFD",
+      "photo": "https://drive.google.com/thumbnail?sz=w600&id=1Lle-abCOgniv02zdtaB61zMuYloT-bZy",
+      "productUrls": [
+        {
+          "label": "🔗 Produkt",
+          "url": "https://sklep.drabiny.info/zageszczarka-gruntu-ubijak-schwartzmann-90kg-1800N-6-5KM.html"
+        }
+      ],
+      "price": 779.7,
+      "vat": 959.0310000000001,
+      "priceDrop": 842.0760000000001,
+      "vatDrop": 1035.75348,
       "priceDropshipping": "",
       "vatDropshipping": ""
     },
