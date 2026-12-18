@@ -53,6 +53,32 @@
       color: #0f172a;
     }
 
+    /* --- ZIMOWY POSTER --- */
+    .winter-poster {
+      position: relative;
+      width: 100%;
+      height: clamp(180px, 26vw, 360px);
+      overflow: hidden;
+      background: #0f172a;
+    }
+    .winter-poster img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center;
+    }
+    .winter-poster::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at center, transparent 58%, rgba(15,23,42,0.12) 100%),
+        linear-gradient(to bottom, rgba(15,23,42,0.04), transparent 18%, transparent 82%, rgba(15,23,42,0.08));
+      box-shadow: inset 0 0 42px rgba(15,23,42,0.10);
+    }
+
     /* --- ФІКСОВАНА ПАНЕЛЬ ФІЛЬТРІВ --- */
     .sticky-filter {
       position: sticky;
@@ -474,6 +500,7 @@
     @media (max-width: 576px) {
       .top-header { flex-direction: column; align-items: stretch; text-align: center; }
       .header-address { text-align: center; }
+      .winter-poster { height: 180px; }
       .filter-section { flex-direction: column; align-items: stretch; }
       .filter-group { flex: 1 1 auto; }
       .sticky-filter { padding: 10px 12px; }
@@ -495,12 +522,16 @@
 
 <div class="top-header">
   <div class="logo-area">
-    <img src="logo.png" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+    <img src="logo_zima.png" alt="Logo" class="logo-img" onerror="this.style.display='none'">
   </div>
   <div class="header-address">
     <strong>Adres:</strong> ul. Armii Krajowej 74, 58-130 Żarów<br>
     <span style="font-size:0.75rem; color:#94a3b8;">📞 74 857 03 39 | ✉ sklep@drabiny.info</span>
   </div>
+</div>
+
+<div class="winter-poster" aria-label="Zimowy poster reklamowy">
+  <img src="poster_zima.jpeg" alt="Wesołych Świąt i Szczęśliwego Nowego Roku">
 </div>
 
 <div class="sticky-filter" id="stickyFilter">
